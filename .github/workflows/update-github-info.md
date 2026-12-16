@@ -13,6 +13,8 @@ safe-outputs:
 tools:
   edit:
   web-fetch:
+permissions:
+  contents: read
 network:
   allowed:
     - github.com
