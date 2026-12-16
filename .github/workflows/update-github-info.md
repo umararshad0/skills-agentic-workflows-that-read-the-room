@@ -22,7 +22,7 @@ network:
     - awesome-copilot.github.com
 engine:
   id: copilot
-  model: sonnet
+  model: gpt-4.1
   copilot-sdk: true
 ---
 
